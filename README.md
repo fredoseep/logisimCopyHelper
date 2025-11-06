@@ -1,0 +1,2 @@
+# logisimCopyHelper
+一个简单的logisim跨窗口复制工具
